@@ -171,8 +171,6 @@ Feel free to submit pull requests or open issues for improvements.
 License
 
 This project is licensed under the MIT License.
->>>>>>> d864b62040c40f6b8b7ed7caddbca82d528215d6
-=======
 # Garments Products Selling Website
 
 ### A Complete Laravel-Based Garments E-commerce Management System
