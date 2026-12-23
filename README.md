@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
 # Aurelia Atelier — Garments E-Commerce Store
 
 A complete, ready-to-run Laravel 12 + MySQL online clothing store with a customer storefront and a full admin console. Built with original demo branding, copyright-free local SVG demo artwork, and no paid packages.
@@ -393,4 +391,3 @@ This project is intended for educational, development, and business purposes. Re
 ---
 
 **Developed with dedication by Md. Mahfuzur Rahman Siam.**
->>>>>>> 69e977d2e882842d6de4711a3b071725493110c4
