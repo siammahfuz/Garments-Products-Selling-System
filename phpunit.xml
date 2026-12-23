@@ -3,7 +3,11 @@
          xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
          bootstrap="vendor/autoload.php"
          colors="true"
+<<<<<<< HEAD
 >
+=======
+> 
+>>>>>>> d864b62040c40f6b8b7ed7caddbca82d528215d6
     <testsuites>
         <testsuite name="Unit">
             <directory>tests/Unit</directory>
@@ -19,14 +23,20 @@
     </source>
     <php>
         <env name="APP_ENV" value="testing"/>
+<<<<<<< HEAD
         <env name="APP_URL" value="http://localhost"/>
+=======
+>>>>>>> d864b62040c40f6b8b7ed7caddbca82d528215d6
         <env name="APP_MAINTENANCE_DRIVER" value="file"/>
         <env name="BCRYPT_ROUNDS" value="4"/>
         <env name="BROADCAST_CONNECTION" value="null"/>
         <env name="CACHE_STORE" value="array"/>
         <env name="DB_CONNECTION" value="sqlite"/>
         <env name="DB_DATABASE" value=":memory:"/>
+<<<<<<< HEAD
         <env name="DB_URL" value=""/>
+=======
+>>>>>>> d864b62040c40f6b8b7ed7caddbca82d528215d6
         <env name="MAIL_MAILER" value="array"/>
         <env name="QUEUE_CONNECTION" value="sync"/>
         <env name="SESSION_DRIVER" value="array"/>
