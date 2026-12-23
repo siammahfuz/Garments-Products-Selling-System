@@ -1,0 +1,15 @@
+# Place this file in public_html/ ONLY when the Laravel project itself lives in
+# public_html/ and you want requests to be routed into its public/ directory.
+# Preferred setup: set your domain's Document Root to /public_html/garments-store/public
+# and leave this file unused.
+
+RewriteEngine On
+
+# Send all requests to the Laravel public/ front controller
+RewriteCond %{REQUEST_URI} !^/public/
+RewriteRule ^(.*)$ public/$1 [L]
+
+# Prevent direct access to sensitive files
+<FilesMatch "^\.env|\.htaccess|composer\.(json|lock)">
+    Require all denied
+</FilesMatch>

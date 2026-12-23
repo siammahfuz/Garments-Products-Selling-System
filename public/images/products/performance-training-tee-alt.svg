@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eae3d8"/>
+      <stop offset="1" stop-color="#e9e2d8"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#344c56"/>
+      <stop offset="1" stop-color="#4b6570"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#1b1a18" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <circle cx="300" cy="390" r="235" fill="#ffffff" fill-opacity=".22"/>
+  <g filter="url(#sh)" fill="url(#cloth)" stroke="#1b1a18" stroke-opacity=".08" stroke-width="2">
+    <path d="M220 195 L262 170 Q300 192 338 170 L380 195 L440 245 L405 300 L375 278 L375 545 Q300 565 225 545 L225 278 L195 300 L160 245 Z"/><path d="M225 505 L375 505" stroke="#ffffff" stroke-opacity=".55" stroke-width="8"/><path d="M262 170 L265 220 M338 170 L335 220" stroke="#ffffff" stroke-opacity=".5" stroke-width="5"/>
+  </g>
+  <text x="300" y="745" text-anchor="middle" font-family="Georgia,serif" font-size="15" letter-spacing="5" fill="#1b1a18" fill-opacity=".38">AURELIA ATELIER</text>
+</svg>

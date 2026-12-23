@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="1400" height="700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2eee8"/>
+      <stop offset="1" stop-color="#e2d9cc"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b7a893"/>
+      <stop offset="1" stop-color="#7c6d5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="700" fill="url(#bg)"/>
+  <circle cx="1080" cy="350" r="310" fill="#ffffff" fill-opacity=".2"/>
+  <g transform="translate(790 20) scale(0.86)" fill="url(#cloth)" opacity=".92">
+    <path d="M210 190 L260 160 L300 195 L340 160 L390 190 L455 240 L415 305 L378 278 L378 580 L222 580 L222 278 L185 305 L145 240 Z"/><path d="M300 195 L300 580" stroke="#1b1a18" stroke-opacity=".2" stroke-width="4"/><path d="M240 370 L285 370 M315 370 L360 370" stroke="#1b1a18" stroke-opacity=".25" stroke-width="4" stroke-linecap="round"/><path d="M222 480 L378 480" stroke="#1b1a18" stroke-opacity=".14" stroke-width="3"/>
+  </g>
+  <text x="90" y="240" font-family="Georgia,serif" font-size="68" fill="#1b1a18">Atelier</text>
+  <line x1="90" y1="285" x2="160" y2="285" stroke="#9b5d42" stroke-width="3"/>
+  <text x="90" y="340" font-family="Arial,sans-serif" font-size="20" letter-spacing="3" fill="#4a4844">DEMO EDITORIAL ARTWORK</text>
+  <text x="90" y="625" font-family="Arial,sans-serif" font-size="12" letter-spacing="6" fill="#8a857e">AURELIA ATELIER · ORIGINAL SAMPLE VISUAL</text>
+</svg>

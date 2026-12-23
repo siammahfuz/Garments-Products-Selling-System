@@ -1,0 +1,90 @@
+# Aurelia Atelier — Garments E-Commerce Store
+
+A complete, ready-to-run Laravel 12 + MySQL online clothing store with a customer storefront and a full admin console. Built with original demo branding, copyright-free local SVG demo artwork, and no paid packages.
+
+## What Is Included
+
+### Customer Storefront
+- Home page with hero/promo banners, featured collections, best sellers, new arrivals, testimonials, and journal
+- Full catalog (`/shop`, `/products`) with category/gender/collection pages, search, sorting, and multi-filter sidebar (size, color, brand, price range, material, fabric, pattern, fit)
+- Product detail page with gallery, size × color variant matrix, live stock/price display, AJAX add-to-cart, wishlist toggle, reviews, and related products
+- Guest & logged-in shopping cart with quantity controls, coupon application, and live order summary
+- Checkout with saved addresses, district-based shipping calculation, coupons, and configurable manual payment methods (Cash on Delivery, bKash, Nagad, Bank Transfer) plus an integration-ready online gateway slot (inactive by default)
+- Order confirmation, printable invoice, self-service order tracking, customer dashboard, order history, returns, product reviews, saved addresses, profile/password management, and wishlist
+- Information pages (About, Contact, FAQ, Shipping Policy, Return & Refund Policy, Privacy Policy, Terms), blog/journal, newsletter, `sitemap.xml` and `robots.txt`
+
+### Admin Console (`/admin`)
+- Role-based access control (Admin / Staff / Customer) with granular permissions
+- Dashboard with revenue, orders, customers, low-stock alerts, monthly sales, and recent orders
+- Full CRUD for products (dynamic size × color variant generator, per-variant stock and price adjustment, multiple image uploads), categories, brands, attributes/values, banners, pages, blog posts, testimonials, FAQs, coupons, and shipping zones/rates
+- Inventory management with stock adjustments and full movement history
+- Order workflow (pending → processing → shipped → out_for_delivery → delivered / cancelled / returned / refunded) with automatic stock restock on cancellation and shipment tracking numbers
+- Payment verification, return requests, refund recording, customer management, reviews moderation, contact messages, reports & analytics, store settings, and activity logs
+
+### Safety & Correctness
+- Order placement runs inside a database transaction with `lockForUpdate` on variants and atomic stock decrement
+- Manual payments never auto-mark as paid — an administrator verifies them
+- Online payment gateway is explicitly disabled until credentials/integration are added
+- CSRF protection, hashed passwords, permission middleware, validated uploads (JPG/PNG/WEBP/GIF, max 3 MB), and activity logging
+- 17 automated tests (133 assertions) covering storefront and admin flows
+
+## Quick Start (Local WAMP — Windows)
+
+Prerequisites: PHP 8.2+, Composer 2+, Node.js 20+, MySQL 8+/9+, Apache with `mod_rewrite`.
+
+```powershell
+cd C:\wamp64\www\garments-store
+composer install
+npm install
+npm run build
+copy .env.example .env
+php artisan key:generate
+```
+Create the `garments_store` MySQL database, set `DB_*` values in `.env`, then:
+
+```powershell
+php artisan migrate:fresh --seed --force
+```
+
+Open: **http://localhost/garments-store/public**
+
+### Demo Accounts
+| Role | Email | Password |
+|---|---|---|
+| Administrator | `admin@aurelia-atelier.local` | `Admin@123` |
+| Customer | `customer@example.com` | `Customer@123` |
+
+Admin login: **http://localhost/garments-store/public/admin/login**
+
+### Demo Coupons
+| Code | Offer |
+|---|---|
+| `WELCOME10` | 10% off, minimum order ৳1,500, max discount ৳500 |
+| `FREESHIP` | Free shipping |
+| `AURELIA500` | ৳500 off, minimum order ৳4,000 |
+
+## Documentation
+
+| Guide | Purpose |
+|---|---|
+| [INSTALLATION_GUIDE.md](INSTALLATION_GUIDE.md) | Step-by-step local installation on WAMP and troubleshooting |
+| [DATABASE_SETUP.md](DATABASE_SETUP.md) | Database creation, migrations, seeders, schema overview, backup/restore |
+| [ADMIN_GUIDE.md](ADMIN_GUIDE.md) | Daily store operations for a non-technical store owner |
+| [CPANEL_DEPLOYMENT_GUIDE.md](CPANEL_DEPLOYMENT_GUIDE.md) | Uploading the ready-made package to cPanel shared hosting |
+| [PRODUCTION_CHECKLIST.md](PRODUCTION_CHECKLIST.md) | Security & launch checklist before accepting real orders |
+| [PROJECT_STATUS.md](PROJECT_STATUS.md) | Build phases, verification results, and current status |
+
+## Testing
+
+```powershell
+php artisan test
+```
+
+All 17 tests pass on SQLite in-memory (`phpunit.xml`), validating public pages, catalog, cart, coupons, checkout, stock deduction, payment gating, customer accounts, and all admin pages/CRUD.
+
+## Notes About Demo Mode
+
+- All products, images, orders, and reviews are **sample data**; run `php artisan migrate:fresh --seed --force` to reset.
+- Demo artwork lives in `public/images/` as original SVGs generated by `scripts/generate-demo-images.php`. Uploads from the admin panel are saved to `public/uploads/` — no storage symlink is required.
+- Mail uses `MAIL_MAILER=log` by default (emails are written to `storage/logs/laravel.log`). Configure SMTP before going live.
+- The bKash/Nagad/Bank Transfer instructions are demo placeholders — replace them in **Admin → Store Settings → Payments** with your real merchant details.

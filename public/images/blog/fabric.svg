@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="1400" height="700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2eee8"/>
+      <stop offset="1" stop-color="#e2d9cc"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b7a893"/>
+      <stop offset="1" stop-color="#7c6d5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="700" fill="url(#bg)"/>
+  <circle cx="1080" cy="350" r="310" fill="#ffffff" fill-opacity=".2"/>
+  <g transform="translate(790 20) scale(0.86)" fill="url(#cloth)" opacity=".92">
+    <path d="M215 190 L260 165 Q300 185 340 165 L385 190 L455 240 L418 300 L375 275 L375 585 Q300 600 225 585 L225 275 L182 300 L145 240 Z"/><path d="M260 165 L300 285 L340 165 Z" fill="#ffffff" fill-opacity=".34"/><path d="M300 285 L300 585" stroke="#1b1a18" stroke-opacity=".12" stroke-width="3"/><circle cx="300" cy="325" r="3.5" fill="#1b1a18" fill-opacity=".2"/><circle cx="300" cy="385" r="3.5" fill="#1b1a18" fill-opacity=".2"/><circle cx="300" cy="445" r="3.5" fill="#1b1a18" fill-opacity=".2"/><circle cx="300" cy="505" r="3.5" fill="#1b1a18" fill-opacity=".2"/>
+  </g>
+  <text x="90" y="240" font-family="Georgia,serif" font-size="68" fill="#1b1a18">Fabric</text>
+  <line x1="90" y1="285" x2="160" y2="285" stroke="#9b5d42" stroke-width="3"/>
+  <text x="90" y="340" font-family="Arial,sans-serif" font-size="20" letter-spacing="3" fill="#4a4844">DEMO EDITORIAL ARTWORK</text>
+  <text x="90" y="625" font-family="Arial,sans-serif" font-size="12" letter-spacing="6" fill="#8a857e">AURELIA ATELIER · ORIGINAL SAMPLE VISUAL</text>
+</svg>
